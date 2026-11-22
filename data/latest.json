@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-21 16:39 IST",
+  "checked_at": "2026-11-22 16:59 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -42,10 +42,10 @@
       "name": "Nutrabay Pure Pea Protein Isolate",
       "brand": "Nutrabay",
       "mrp": 849,
-      "price": 649,
-      "discount_pct": 23.6,
+      "price": 599,
+      "discount_pct": 29.4,
       "size_g": 500.0,
-      "price_per_100g": 129.8,
+      "price_per_100g": 119.8,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
       "in_stock": true
     },
@@ -54,10 +54,10 @@
       "name": "Nutrabay BioAbsorb™ Whey Protein Powder | Clinically Tested 54% Better Protein Absorption | 26g Protein/Scoop | India's 1st Protein with ProDiFi™ for No Bloating | No Added Sugar",
       "brand": "Nutrabay",
       "mrp": 859,
-      "price": 859,
-      "discount_pct": 0.0,
+      "price": 749,
+      "discount_pct": 12.8,
       "size_g": 181.0,
-      "price_per_100g": 474.59,
+      "price_per_100g": 413.81,
       "url": "https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444",
       "in_stock": true
     },
@@ -66,10 +66,10 @@
       "name": "Nutrabay Gold Hydrolyzed Pea Protein",
       "brand": "Nutrabay",
       "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
+      "price": 799,
+      "discount_pct": 27.3,
       "size_g": 500.0,
-      "price_per_100g": 179.8,
+      "price_per_100g": 159.8,
       "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
       "in_stock": true
     },
@@ -78,10 +78,10 @@
       "name": "Nutrabay Gold Hydrolyzed Pea Protein",
       "brand": "Nutrabay",
       "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
+      "price": 799,
+      "discount_pct": 27.3,
       "size_g": 500.0,
-      "price_per_100g": 179.8,
+      "price_per_100g": 159.8,
       "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
       "in_stock": true
     },
@@ -90,11 +90,23 @@
       "name": "Nutrabay Gold Hydrolyzed Pea Protein",
       "brand": "Nutrabay",
       "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
+      "price": 799,
+      "discount_pct": 27.3,
       "size_g": 500.0,
-      "price_per_100g": 179.8,
+      "price_per_100g": 159.8,
       "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Pure Pea Protein Isolate",
+      "brand": "Nutrabay",
+      "mrp": 1349,
+      "price": 899,
+      "discount_pct": 33.4,
+      "size_g": 1000.0,
+      "price_per_100g": 89.9,
+      "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
       "in_stock": true
     },
     {
@@ -135,14 +147,14 @@
     },
     {
       "source": "Nutrabay",
-      "name": "Nutrabay Pure Pea Protein Isolate",
+      "name": "Nutrabay Pure Soy Protein Isolate",
       "brand": "Nutrabay",
       "mrp": 1349,
       "price": 999,
       "discount_pct": 25.9,
       "size_g": 1000.0,
       "price_per_100g": 99.9,
-      "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
+      "url": "https://nutrabay.com/product/nutrabay-pure-100-soy-protein-isolate/?pId=4186049",
       "in_stock": true
     },
     {
@@ -166,18 +178,6 @@
       "discount_pct": 6.6,
       "size_g": null,
       "price_per_100g": null,
-      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
-      "brand": "Optimum Nutrition",
-      "mrp": 1079,
-      "price": 1008,
-      "discount_pct": 6.6,
-      "size_g": 155.0,
-      "price_per_100g": 650.32,
       "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
       "in_stock": true
     },
@@ -539,7 +539,7 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://oziva.in/products/daily-protein-activ-for-women-with-clean-whey-protein-multivitamins-tulsi-probiotics-for-improved-everyday-energy-stamina-bone-health-immune-health",
-      "in_stock": true
+      "in_stock": false
     },
     {
       "source": "Wellbeing Nutrition",
@@ -695,7 +695,7 @@
       "size_g": 500.0,
       "price_per_100g": 284.8,
       "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-dark-chocolate-500g",
-      "in_stock": false
+      "in_stock": true
     },
     {
       "source": "Wellbeing Nutrition",
@@ -707,7 +707,7 @@
       "size_g": 500.0,
       "price_per_100g": 284.8,
       "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-cold-coffee-500g",
-      "in_stock": false
+      "in_stock": true
     },
     {
       "source": "Wellbeing Nutrition",
