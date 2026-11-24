@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-23 18:22 IST",
+  "checked_at": "2026-11-24 19:17 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -59,18 +59,6 @@
       "size_g": 181.0,
       "price_per_100g": 413.81,
       "url": "https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Wellness Vegan Plant Protein Powder + Superfoods",
-      "brand": "Nutrabay",
-      "mrp": 1199,
-      "price": 799,
-      "discount_pct": 33.4,
-      "size_g": 500.0,
-      "price_per_100g": 159.8,
-      "url": "https://nutrabay.com/product/nutrabay-wellness-vegan-plant-protein-powder-superfoods/?pId=4698878",
       "in_stock": true
     },
     {
@@ -173,12 +161,24 @@
       "source": "Nutrabay",
       "name": "Naturaltein Plant Protein",
       "brand": "Naturaltein",
-      "mrp": 3000,
+      "mrp": 2225,
       "price": 999,
-      "discount_pct": 66.7,
+      "discount_pct": 55.1,
       "size_g": 500.0,
       "price_per_100g": 199.8,
       "url": "https://nutrabay.com/product/naturaltein-vegan-plant-protein/?pId=6742490",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
+      "brand": "Optimum Nutrition",
+      "mrp": 1079,
+      "price": 1008,
+      "discount_pct": 6.6,
+      "size_g": null,
+      "price_per_100g": null,
+      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
       "in_stock": true
     },
     {
@@ -186,8 +186,8 @@
       "name": "100% Pure & Natural Moringa Powder",
       "brand": "Fastandup",
       "mrp": 250.0,
-      "price": 213.0,
-      "discount_pct": 14.8,
+      "price": 238.0,
+      "discount_pct": 4.8,
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/100-pure-natural-moringa-powder",
@@ -215,6 +215,18 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/plant-protein-rich-chocolate-single-serving-sachet-combo-pack",
+      "in_stock": true
+    },
+    {
+      "source": "Fast&Up",
+      "name": "Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 5 Day Pack)",
+      "brand": "Fastandup",
+      "mrp": 699.0,
+      "price": 664.0,
+      "discount_pct": 5.0,
+      "size_g": 20.0,
+      "price_per_100g": null,
+      "url": "https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate",
       "in_stock": true
     },
     {
@@ -291,6 +303,18 @@
     },
     {
       "source": "Fast&Up",
+      "name": "Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 10 Day Pack)",
+      "brand": "Fastandup",
+      "mrp": 1398.0,
+      "price": 1258.0,
+      "discount_pct": 10.0,
+      "size_g": 20.0,
+      "price_per_100g": null,
+      "url": "https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate",
+      "in_stock": true
+    },
+    {
+      "source": "Fast&Up",
       "name": "Plant Protein - Cookies & Cream - 500g",
       "brand": "Fastandup",
       "mrp": 1599.0,
@@ -315,6 +339,18 @@
     },
     {
       "source": "Fast&Up",
+      "name": "Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 15 Day Pack)",
+      "brand": "Fastandup",
+      "mrp": 2097.0,
+      "price": 1782.0,
+      "discount_pct": 15.0,
+      "size_g": 20.0,
+      "price_per_100g": null,
+      "url": "https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate",
+      "in_stock": true
+    },
+    {
+      "source": "Fast&Up",
       "name": "Daily Fiber + Plant Protein Rich Chocolate Combo",
       "brand": "Fastandup",
       "mrp": 3715.0,
@@ -323,42 +359,6 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/daily-fiber-plant-protein-rich-chocolate-combo",
-      "in_stock": true
-    },
-    {
-      "source": "Fast&Up",
-      "name": "Yeast Protein - Coffee - 1kg",
-      "brand": "Fastandup",
-      "mrp": 2499.0,
-      "price": 2249.0,
-      "discount_pct": 10.0,
-      "size_g": 1000.0,
-      "price_per_100g": 224.9,
-      "url": "https://in.fastandup.com/products/yeast-protein-coffee-1kg",
-      "in_stock": true
-    },
-    {
-      "source": "Fast&Up",
-      "name": "Yeast Protein - Unflavoured - 1kg",
-      "brand": "Fastandup",
-      "mrp": 2499.0,
-      "price": 2249.0,
-      "discount_pct": 10.0,
-      "size_g": 1000.0,
-      "price_per_100g": 224.9,
-      "url": "https://in.fastandup.com/products/yeast-protein-unflavoured-1kg",
-      "in_stock": true
-    },
-    {
-      "source": "Fast&Up",
-      "name": "Yeast Protein - Rich Chocolate - 1kg",
-      "brand": "Fastandup",
-      "mrp": 2499.0,
-      "price": 2249.0,
-      "discount_pct": 10.0,
-      "size_g": 1000.0,
-      "price_per_100g": 224.9,
-      "url": "https://in.fastandup.com/products/yeast-protein-rich-chocolate-1kg",
       "in_stock": true
     },
     {
@@ -471,6 +471,18 @@
     },
     {
       "source": "OZiva",
+      "name": "Plant Protein + Pro-Digest Assorted flavour | 5 Sachets",
+      "brand": "OZiva",
+      "mrp": 699.0,
+      "price": 699.0,
+      "discount_pct": 0.0,
+      "size_g": null,
+      "price_per_100g": null,
+      "url": "https://oziva.in/products/plant-protein-pro-digest-assorted-flavour-sachets-of-5-copy",
+      "in_stock": true
+    },
+    {
+      "source": "OZiva",
       "name": "Plant Protein + Pro-Digest - Assorted Flavours (Pack of 1 (5 Sachets))",
       "brand": "OZiva",
       "mrp": 699.0,
@@ -528,18 +540,6 @@
       "price_per_100g": null,
       "url": "https://oziva.in/products/daily-protein-activ-for-women-with-clean-whey-protein-multivitamins-tulsi-probiotics-for-improved-everyday-energy-stamina-bone-health-immune-health",
       "in_stock": true
-    },
-    {
-      "source": "OZiva",
-      "name": "Daily Protein Activ for Women (Classic Vanilla / Starter Pack)",
-      "brand": "OZiva",
-      "mrp": 799.0,
-      "price": 799.0,
-      "discount_pct": 0.0,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://oziva.in/products/daily-protein-activ-for-women-with-clean-whey-protein-multivitamins-tulsi-probiotics-for-improved-everyday-energy-stamina-bone-health-immune-health",
-      "in_stock": false
     },
     {
       "source": "Wellbeing Nutrition",
@@ -935,7 +935,7 @@
       "size_g": 900,
       "price_per_100g": null,
       "url": "https://myfitness.co.in/products/pro-fitness-rolled-oats-900g",
-      "in_stock": true
+      "in_stock": false
     },
     {
       "source": "MyFitness",
