@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-24 19:17 IST",
+  "checked_at": "2026-11-25 18:29 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -10,30 +10,6 @@
       "discount_pct": 0.0,
       "size_g": 40.0,
       "price_per_100g": 172.5,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 69,
-      "price": 69,
-      "discount_pct": 0.0,
-      "size_g": 40.0,
-      "price_per_100g": 172.5,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 99,
-      "price": 99,
-      "discount_pct": 0.0,
-      "size_g": 40.0,
-      "price_per_100g": 247.5,
       "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
       "in_stock": true
     },
@@ -59,6 +35,18 @@
       "size_g": 181.0,
       "price_per_100g": 413.81,
       "url": "https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Wellness Vegan Plant Protein Powder + Superfoods",
+      "brand": "Nutrabay",
+      "mrp": 1199,
+      "price": 799,
+      "discount_pct": 33.4,
+      "size_g": 500.0,
+      "price_per_100g": 159.8,
+      "url": "https://nutrabay.com/product/nutrabay-wellness-vegan-plant-protein-powder-superfoods/?pId=4698878",
       "in_stock": true
     },
     {
@@ -155,6 +143,18 @@
       "size_g": 1000.0,
       "price_per_100g": 99.9,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-soy-protein-isolate/?pId=4186049",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Naturaltein Plant Protein",
+      "brand": "Naturaltein",
+      "mrp": 3000,
+      "price": 999,
+      "discount_pct": 66.7,
+      "size_g": 500.0,
+      "price_per_100g": 199.8,
+      "url": "https://nutrabay.com/product/naturaltein-vegan-plant-protein/?pId=6742490",
       "in_stock": true
     },
     {
@@ -759,6 +759,78 @@
     },
     {
       "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Dubai Kunafa)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 1715.0,
+      "price": 131.0,
+      "discount_pct": 92.4,
+      "size_g": 40.0,
+      "price_per_100g": 327.5,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Cafe Mocha)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 1715.0,
+      "price": 131.0,
+      "discount_pct": 92.4,
+      "size_g": 40.0,
+      "price_per_100g": 327.5,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Double Rich chocolate)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 1715.0,
+      "price": 131.0,
+      "discount_pct": 92.4,
+      "size_g": 40.0,
+      "price_per_100g": 327.5,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Irish Chocolate)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 1715.0,
+      "price": 131.0,
+      "discount_pct": 92.4,
+      "size_g": 40.0,
+      "price_per_100g": 327.5,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Kesar Kulfi)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 203.0,
+      "price": 131.0,
+      "discount_pct": 35.5,
+      "size_g": 40.0,
+      "price_per_100g": 327.5,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
+      "name": "AS-IT-IS ATOM NXT Yeast Protein | 31g Protein per Serving | 2.8g Leucine | DigeZyme® Enzymes & 1 Billion CFU Probiotics (42g / Double Rich chocolate)",
+      "brand": "AS-IT-IS Nutrition",
+      "mrp": 1715.0,
+      "price": 131.0,
+      "discount_pct": 92.4,
+      "size_g": 42.0,
+      "price_per_100g": 311.9,
+      "url": "https://asitisnutrition.com/products/as-it-is-atom-nxt-protein",
+      "in_stock": false
+    },
+    {
+      "source": "AS-IT-IS Nutrition",
       "name": "AS-IT-IS ATOM Beginners Whey Protein | 15g Protein per Serving | With DigeZyme® Enzymes (Choco Hazel Fusion / 37g)",
       "brand": "AS-IT-IS Nutrition",
       "mrp": 203.0,
@@ -830,78 +902,6 @@
       "in_stock": false
     },
     {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ATOM Whey Protein XL | 27g Protein per Serving | DigeZyme® Enzymes & 1 Billion CFU Probiotics (36g Sachet / Double Rich Chocolate)",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 234.0,
-      "price": 149.0,
-      "discount_pct": 36.3,
-      "size_g": 36.0,
-      "price_per_100g": 413.89,
-      "url": "https://asitisnutrition.com/products/atom-whey-protein-xl-with-digezyme®-fermented-yeast-protein",
-      "in_stock": false
-    },
-    {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ATOM Whey Protein | 27g Protein per Serving | DigeZyme® Enzymes & 1 Billion CFU Probiotics (Double Rich Chocolate / (36g Travel Sachet))",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 262.0,
-      "price": 167.0,
-      "discount_pct": 36.3,
-      "size_g": 36,
-      "price_per_100g": 463.89,
-      "url": "https://asitisnutrition.com/products/atom-whey-protein",
-      "in_stock": true
-    },
-    {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ATOM Nitro Whey with Creasure® | 33g Protein, 3g Creatine per Serving | With DigeZyme® Enzymes (Double Rich Chocolate / 45g)",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 289.0,
-      "price": 185.0,
-      "discount_pct": 36.0,
-      "size_g": 1000,
-      "price_per_100g": null,
-      "url": "https://asitisnutrition.com/products/atom-nitro-whey-with-creatine-i-33g-protein-3g-creatine-7-4g-bcaa",
-      "in_stock": true
-    },
-    {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ATOM Nitro Whey with Creasure® | 33g Protein, 3g Creatine per Serving | With DigeZyme® Enzymes (Kesar Kulfi / 45g)",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 3407.0,
-      "price": 185.0,
-      "discount_pct": 94.6,
-      "size_g": 1000,
-      "price_per_100g": null,
-      "url": "https://asitisnutrition.com/products/atom-nitro-whey-with-creatine-i-33g-protein-3g-creatine-7-4g-bcaa",
-      "in_stock": false
-    },
-    {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ATOM Nitro Whey with Creasure® | 33g Protein, 3g Creatine per Serving | With DigeZyme® Enzymes (Classic Vanilla / 45g)",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 3407.0,
-      "price": 185.0,
-      "discount_pct": 94.6,
-      "size_g": 1000,
-      "price_per_100g": null,
-      "url": "https://asitisnutrition.com/products/atom-nitro-whey-with-creatine-i-33g-protein-3g-creatine-7-4g-bcaa",
-      "in_stock": false
-    },
-    {
-      "source": "AS-IT-IS Nutrition",
-      "name": "AS-IT-IS ONE Whey Protein Concentrate Sachets | 28g Protein per Serving | Unflavoured (35g Sachet (Pack of 1))",
-      "brand": "AS-IT-IS Nutrition",
-      "mrp": 305.0,
-      "price": 217.0,
-      "discount_pct": 28.9,
-      "size_g": 30,
-      "price_per_100g": 723.33,
-      "url": "https://asitisnutrition.com/products/whey-protein-30g-sachet",
-      "in_stock": true
-    },
-    {
       "source": "MyFitness",
       "name": "Pro.Fitness High Protein Chocolate Oats | Dark Chocolate | Healthy Oats With Nuts, Seeds & Added Whey (375g)",
       "brand": "MYFITNESS",
@@ -924,18 +924,6 @@
       "price_per_100g": 66.4,
       "url": "https://myfitness.co.in/products/pro-fitness-high-protein-chocolate-peanut-butter-oats-made-with-myfitness-chocolate-peanut-butter-27-protein-no-added-refined-sugar",
       "in_stock": true
-    },
-    {
-      "source": "MyFitness",
-      "name": "Pro.Fitness Rolled Oats | 13% Protein | Healthy Oats With High Fiber and Zero Cholesterol (900g)",
-      "brand": "MYFITNESS",
-      "mrp": 320.0,
-      "price": 269.0,
-      "discount_pct": 15.9,
-      "size_g": 900,
-      "price_per_100g": null,
-      "url": "https://myfitness.co.in/products/pro-fitness-rolled-oats-900g",
-      "in_stock": false
     },
     {
       "source": "MyFitness",
@@ -1079,6 +1067,18 @@
       "size_g": 610,
       "price_per_100g": 49.02,
       "url": "https://myfitness.co.in/products/myfitness-olympia-edition-dark-chocolate-peanut-butter-with-added-whey-smooth",
+      "in_stock": true
+    },
+    {
+      "source": "MyFitness",
+      "name": "MyFitness Peanut Butter - Dark Chocolate | 29% Protein | Crispy | Rich Chocolate Peanut Butter Spread (510 g)",
+      "brand": "MYFITNESS",
+      "mrp": 399.0,
+      "price": 319.0,
+      "discount_pct": 20.1,
+      "size_g": 610,
+      "price_per_100g": 52.3,
+      "url": "https://myfitness.co.in/products/myfitness-peanut-butter-dark-chocolate-29-protein-crispy-rich-chocolate-peanut-butter-spread",
       "in_stock": true
     },
     {
