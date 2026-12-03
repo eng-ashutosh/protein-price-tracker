@@ -4,7 +4,7 @@ Daily-updated protein powder prices scraped from Indian D2C brand stores and
 Nutrabay via a [GitHub Actions](.github/workflows/daily-price-check.yml) cron
 job. Data sources and rationale: see [SOURCES.md](SOURCES.md).
 
-**Last checked:** 2026-12-02 02:42 IST
+**Last checked:** 2026-12-03 07:54 IST
 
 Full history: [`data/history.csv`](data/history.csv) &middot; latest snapshot:
 [`data/latest.json`](data/latest.json)
@@ -51,20 +51,20 @@ why Amazon/Flipkart/HealthKart/BigBasket aren't scraped).
 | Product | MRP | Price | Discount | ₹/100g (pack) | Stock | Link |
 |---|---:|---:|---:|---:|:---:|---|
 | 100% Pure & Natural Moringa Powder | ₹250 | ₹238 | 5% | - | ✅ | [view](https://in.fastandup.com/products/100-pure-natural-moringa-powder) |
-| Plant Protein - Assorted Pack | ₹270 | ₹243 | 10% | - | ❌ | [view](https://in.fastandup.com/products/fast-up-plant-protein-assorted-pack) |
+| Plant Protein - Assorted Pack | ₹270 | ₹270 | 0% | - | ❌ | [view](https://in.fastandup.com/products/fast-up-plant-protein-assorted-pack) |
 | Plant Protein - Rich Chocolate - Single Serving Sachet Combo Pack (Rich Chocolate / Pack of 5) | ₹450 | ₹396 | 12% | - | ✅ | [view](https://in.fastandup.com/products/plant-protein-rich-chocolate-single-serving-sachet-combo-pack) |
 | Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 5 Day Pack) | ₹699 | ₹664 | 5% | - | ✅ | [view](https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate) |
 | Plant Protein - Rich Chocolate - Single Serving Sachet Combo Pack (Rich Chocolate / Pack of 10) | ₹900 | ₹765 | 15% | - | ✅ | [view](https://in.fastandup.com/products/plant-protein-rich-chocolate-single-serving-sachet-combo-pack) |
 | Plant Protein - Rich Chocolate - Single Serving Sachet Combo Pack (Rich Chocolate / Pack of 15) | ₹1,350 | ₹1,107 | 18% | - | ✅ | [view](https://in.fastandup.com/products/plant-protein-rich-chocolate-single-serving-sachet-combo-pack) |
-| Plant Protein - Cookies & Cream - 500g | ₹1,599 | ₹1,119 | 30% | ₹223.86 | ✅ | [view](https://in.fastandup.com/products/plant-protein-cookies-cream-500g) |
-| Plant Protein - Rich Chocolate – 500gms | ₹1,599 | ₹1,119 | 30% | ₹223.86 | ✅ | [view](https://in.fastandup.com/products/plant-protein-powder-500gms) |
 | Yeast Protein - Unflavoured - 500g | ₹1,299 | ₹1,169 | 10% | ₹233.80 | ✅ | [view](https://in.fastandup.com/products/yeast-protein-unflavoured-500g) |
 | Yeast Protein - Coffee - 500g | ₹1,299 | ₹1,169 | 10% | ₹233.80 | ✅ | [view](https://in.fastandup.com/products/yeast-protein-coffee-500g) |
 | Yeast Protein - Rich Chocolate - 500g | ₹1,299 | ₹1,169 | 10% | ₹233.80 | ❌ | [view](https://in.fastandup.com/products/yeast-protein-rich-chocolate-500g) |
 | Yeast Protein - Cookies & Cream - 500g | ₹1,299 | ₹1,169 | 10% | ₹233.80 | ✅ | [view](https://in.fastandup.com/products/yeast-protein-cookies-cream-500g) |
 | Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 10 Day Pack) | ₹1,398 | ₹1,258 | 10% | - | ✅ | [view](https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate) |
+| Plant Protein - Cookies & Cream - 500g | ₹1,599 | ₹1,599 | 0% | ₹319.80 | ✅ | [view](https://in.fastandup.com/products/plant-protein-cookies-cream-500g) |
+| Plant Protein - Rich Chocolate – 500gms | ₹1,599 | ₹1,599 | 0% | ₹319.80 | ✅ | [view](https://in.fastandup.com/products/plant-protein-powder-500gms) |
 | Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 15 Day Pack) | ₹2,097 | ₹1,782 | 15% | - | ✅ | [view](https://in.fastandup.com/products/lean-protein-20g-plant-protein-1000mg-carnitine-chocolate) |
-| Plant Protein - Alphonso Mango - 1Kg | ₹3,115 | ₹1,962 | 37% | ₹196.25 | ✅ | [view](https://in.fastandup.com/products/plant-protein-alphonso-mango-25-servings) |
+| Plant Protein - Cookies & Cream - 500g Pack of 2 | ₹3,198 | ₹2,015 | 37% | ₹402.95 | ✅ | [view](https://in.fastandup.com/products/plant-protein-cookies-cream-500g-pack-of-2) |
 
 ## GNC India
 

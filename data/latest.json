@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02 02:42 IST",
+  "checked_at": "2026-12-03 07:54 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -198,8 +198,8 @@
       "name": "Plant Protein - Assorted Pack",
       "brand": "Fastandup",
       "mrp": 270.0,
-      "price": 243.0,
-      "discount_pct": 10.0,
+      "price": 270.0,
+      "discount_pct": 0.0,
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/fast-up-plant-protein-assorted-pack",
@@ -251,30 +251,6 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/plant-protein-rich-chocolate-single-serving-sachet-combo-pack",
-      "in_stock": true
-    },
-    {
-      "source": "Fast&Up",
-      "name": "Plant Protein - Cookies & Cream - 500g",
-      "brand": "Fastandup",
-      "mrp": 1599.0,
-      "price": 1119.3,
-      "discount_pct": 30.0,
-      "size_g": 500.0,
-      "price_per_100g": 223.86,
-      "url": "https://in.fastandup.com/products/plant-protein-cookies-cream-500g",
-      "in_stock": true
-    },
-    {
-      "source": "Fast&Up",
-      "name": "Plant Protein - Rich Chocolate – 500gms",
-      "brand": "Fastandup",
-      "mrp": 1599.0,
-      "price": 1119.3,
-      "discount_pct": 30.0,
-      "size_g": 500.0,
-      "price_per_100g": 223.86,
-      "url": "https://in.fastandup.com/products/plant-protein-powder-500gms",
       "in_stock": true
     },
     {
@@ -339,6 +315,30 @@
     },
     {
       "source": "Fast&Up",
+      "name": "Plant Protein - Cookies & Cream - 500g",
+      "brand": "Fastandup",
+      "mrp": 1599.0,
+      "price": 1599.0,
+      "discount_pct": 0.0,
+      "size_g": 500.0,
+      "price_per_100g": 319.8,
+      "url": "https://in.fastandup.com/products/plant-protein-cookies-cream-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Fast&Up",
+      "name": "Plant Protein - Rich Chocolate – 500gms",
+      "brand": "Fastandup",
+      "mrp": 1599.0,
+      "price": 1599.0,
+      "discount_pct": 0.0,
+      "size_g": 500.0,
+      "price_per_100g": 319.8,
+      "url": "https://in.fastandup.com/products/plant-protein-powder-500gms",
+      "in_stock": true
+    },
+    {
+      "source": "Fast&Up",
       "name": "Lean Protein - 20G Plant Protein + 1000MG Carnitine - Chocolate (Chocolate / 15 Day Pack)",
       "brand": "Fastandup",
       "mrp": 2097.0,
@@ -351,14 +351,14 @@
     },
     {
       "source": "Fast&Up",
-      "name": "Plant Protein - Alphonso Mango - 1Kg",
+      "name": "Plant Protein - Cookies & Cream - 500g Pack of 2",
       "brand": "Fastandup",
-      "mrp": 3115.0,
-      "price": 1962.45,
+      "mrp": 3198.0,
+      "price": 2014.74,
       "discount_pct": 37.0,
-      "size_g": 1000.0,
-      "price_per_100g": 196.25,
-      "url": "https://in.fastandup.com/products/plant-protein-alphonso-mango-25-servings",
+      "size_g": 500.0,
+      "price_per_100g": 402.95,
+      "url": "https://in.fastandup.com/products/plant-protein-cookies-cream-500g-pack-of-2",
       "in_stock": true
     },
     {
