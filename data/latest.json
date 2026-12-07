@@ -1,18 +1,6 @@
 {
-  "checked_at": "2026-12-06 17:29 IST",
+  "checked_at": "2026-12-07 19:04 IST",
   "items": [
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 99,
-      "price": 69,
-      "discount_pct": 30.3,
-      "size_g": 40.0,
-      "price_per_100g": 172.5,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
     {
       "source": "Nutrabay",
       "name": "Nutrabay Pure Pea Protein Isolate",
@@ -179,6 +167,18 @@
       "size_g": 500.0,
       "price_per_100g": 199.8,
       "url": "https://nutrabay.com/product/the-whole-truth-plant-protein/?pId=3857569",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
+      "brand": "Optimum Nutrition",
+      "mrp": 1079,
+      "price": 1008,
+      "discount_pct": 6.6,
+      "size_g": null,
+      "price_per_100g": null,
+      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
       "in_stock": true
     },
     {
@@ -1302,10 +1302,10 @@
       "name": "GNC High Protein Oats Dark Bliss (Chocolate) (40g)",
       "brand": "GNC India",
       "mrp": 45.0,
-      "price": 45.0,
-      "discount_pct": 0.0,
+      "price": 44.0,
+      "discount_pct": 2.2,
       "size_g": 40.0,
-      "price_per_100g": 112.5,
+      "price_per_100g": 110.0,
       "url": "https://gnc.in/products/gnc-high-protein-oats-dark-bliss-chocolate",
       "in_stock": false
     },
@@ -1326,8 +1326,8 @@
       "name": "GNC Protein Wafer Bar (Chocolate) (Pack of 1 / Chocolate)",
       "brand": "GNC",
       "mrp": 59.0,
-      "price": 55.0,
-      "discount_pct": 6.8,
+      "price": 58.0,
+      "discount_pct": 1.7,
       "size_g": null,
       "price_per_100g": null,
       "url": "https://gnc.in/products/gnc-protein-wafer-bar-chocolate",
@@ -1338,8 +1338,8 @@
       "name": "GNC Protein Wafer Bar (Peanut butter) (Pack of 1 / Peanut Butter)",
       "brand": "GNC",
       "mrp": 59.0,
-      "price": 55.0,
-      "discount_pct": 6.8,
+      "price": 58.0,
+      "discount_pct": 1.7,
       "size_g": null,
       "price_per_100g": null,
       "url": "https://gnc.in/products/gnc-protein-wafer-bar-peanut-butter",
@@ -1350,23 +1350,11 @@
       "name": "GNC Protein Wafer Bar (Coffee) (Pack of 1 / Coffee)",
       "brand": "GNC",
       "mrp": 59.0,
-      "price": 55.0,
-      "discount_pct": 6.8,
+      "price": 58.0,
+      "discount_pct": 1.7,
       "size_g": null,
       "price_per_100g": null,
       "url": "https://gnc.in/products/gnc-protein-wafer-bar-coffee",
-      "in_stock": true
-    },
-    {
-      "source": "GNC India",
-      "name": "GNC Protein Wafer Bar (40g / Chocolate)",
-      "brand": "GNC",
-      "mrp": 60.0,
-      "price": 55.0,
-      "discount_pct": 8.3,
-      "size_g": 40.0,
-      "price_per_100g": 137.5,
-      "url": "https://gnc.in/products/gnc-protein-wafer-bar-upsell",
       "in_stock": true
     },
     {
@@ -1403,6 +1391,18 @@
       "size_g": 40.0,
       "price_per_100g": 147.5,
       "url": "https://gnc.in/products/gnc-protein-popped-chips",
+      "in_stock": true
+    },
+    {
+      "source": "GNC India",
+      "name": "GNC Protein Wafer Bar (40g / Chocolate)",
+      "brand": "GNC",
+      "mrp": 60.0,
+      "price": 59.0,
+      "discount_pct": 1.7,
+      "size_g": 40.0,
+      "price_per_100g": 147.5,
+      "url": "https://gnc.in/products/gnc-protein-wafer-bar-upsell",
       "in_stock": true
     },
     {
