@@ -1,6 +1,18 @@
 {
-  "checked_at": "2026-12-07 19:04 IST",
+  "checked_at": "2026-12-08 20:00 IST",
   "items": [
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 99,
+      "price": 69,
+      "discount_pct": 30.3,
+      "size_g": 40.0,
+      "price_per_100g": 172.5,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
     {
       "source": "Nutrabay",
       "name": "Nutrabay Pure Pea Protein Isolate",
@@ -11,6 +23,18 @@
       "size_g": 500.0,
       "price_per_100g": 119.8,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "TruNativ Plant Based Everyday Protein - Protein You Can Cook With!",
+      "brand": "TruNativ",
+      "mrp": 699,
+      "price": 599,
+      "discount_pct": 14.3,
+      "size_g": 165.0,
+      "price_per_100g": 363.03,
+      "url": "https://nutrabay.com/product/trunativ-plant-based-everyday-protein-protein-you-can-cook-with/?pId=9485223",
       "in_stock": true
     },
     {
@@ -63,30 +87,6 @@
     },
     {
       "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 799,
-      "discount_pct": 27.3,
-      "size_g": 500.0,
-      "price_per_100g": 159.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nakpro Nutrition Platinum Soy Protein Isolate",
-      "brand": "Nakpro Nutrition",
-      "mrp": 2300,
-      "price": 854,
-      "discount_pct": 62.9,
-      "size_g": 1000.0,
-      "price_per_100g": 85.4,
-      "url": "https://nutrabay.com/product/nakpro-vegan-soy-protein-isolate-90-raw-pure-natural-vegetarian-plant-protein-supplement-powder/?pId=3990475",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
       "name": "Nutrabay Pure Pea Protein Isolate",
       "brand": "Nutrabay",
       "mrp": 1349,
@@ -95,6 +95,18 @@
       "size_g": 1000.0,
       "price_per_100g": 89.9,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nakpro Nutrition Platinum Soy Protein Isolate",
+      "brand": "Nakpro Nutrition",
+      "mrp": 2300,
+      "price": 899,
+      "discount_pct": 60.9,
+      "size_g": 1000.0,
+      "price_per_100g": 89.9,
+      "url": "https://nutrabay.com/product/nakpro-vegan-soy-protein-isolate-90-raw-pure-natural-vegetarian-plant-protein-supplement-powder/?pId=3990475",
       "in_stock": true
     },
     {
@@ -149,18 +161,6 @@
       "source": "Nutrabay",
       "name": "The Whole Truth Plant Protein | With Real Ingredients",
       "brand": "The Whole Truth",
-      "mrp": 1575,
-      "price": 999,
-      "discount_pct": 36.6,
-      "size_g": 500.0,
-      "price_per_100g": 199.8,
-      "url": "https://nutrabay.com/product/the-whole-truth-plant-protein/?pId=3857569",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "The Whole Truth Plant Protein | With Real Ingredients",
-      "brand": "The Whole Truth",
       "mrp": 1425,
       "price": 999,
       "discount_pct": 29.9,
@@ -203,7 +203,7 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://in.fastandup.com/products/fast-up-plant-protein-assorted-pack",
-      "in_stock": false
+      "in_stock": true
     },
     {
       "source": "Fast&Up",
@@ -651,6 +651,18 @@
     },
     {
       "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 31g | 500g | Unflavoured (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1799.0,
+      "price": 1529.0,
+      "discount_pct": 15.0,
+      "size_g": 500.0,
+      "price_per_100g": 305.8,
+      "url": "https://wellbeingnutrition.com/products/unflavoured-yeast-protein-powder-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
       "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | Dark Chocolate Hazelnut (Pack of 1)",
       "brand": "Wellbeing Nutrition",
       "mrp": 1799.0,
@@ -707,18 +719,6 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-for-women",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Superfood Plant Protein | British Banoffee Pie (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-in-banoffee-pie",
       "in_stock": true
     },
     {
@@ -939,7 +939,7 @@
     },
     {
       "source": "MyFitness",
-      "name": "MyFitness Peanut Butter - Chocolate | 26% Protein | Crunchy | Chocolate Peanut Butter Spread (510 g)",
+      "name": "MyFitness Peanut Butter - Chocolate | 26g Protein | Crunchy | Chocolate Peanut Butter Spread (510 g)",
       "brand": "myfitness-official-store",
       "mrp": 319.0,
       "price": 275.0,
@@ -975,7 +975,7 @@
     },
     {
       "source": "MyFitness",
-      "name": "MyFitness Peanut Butter - Chocolate | 26% Protein | Crispy | Chocolate Peanut Butter Spread (510 g)",
+      "name": "MyFitness Peanut Butter - Chocolate | 26g Protein | Crispy | Chocolate Peanut Butter Spread (510 g)",
       "brand": "myfitness-official-store",
       "mrp": 319.0,
       "price": 275.0,
@@ -1047,7 +1047,7 @@
     },
     {
       "source": "MyFitness",
-      "name": "Pro.Fitness Creatine Monohydrate Unflavoured | 3g Creatine per Serving | Micronised for Easy Mixing | Supports Strength & Performance | 100g (100g)",
+      "name": "Pro.Fitness Creatine Monohydrate Powder, Unflavoured | Lab Tested | 3g Creatine per Serving | Supports Muscle Strength, Power & Workout Performance (100g)",
       "brand": "MYFITNESS",
       "mrp": 699.0,
       "price": 299.0,
@@ -1127,7 +1127,7 @@
       "size_g": 500.0,
       "price_per_100g": 222.4,
       "url": "https://naturaltein.in/products/plant-protein",
-      "in_stock": true
+      "in_stock": false
     },
     {
       "source": "Naturaltein",
@@ -1139,7 +1139,7 @@
       "size_g": 500.0,
       "price_per_100g": 222.4,
       "url": "https://naturaltein.in/products/plant-protein",
-      "in_stock": true
+      "in_stock": false
     },
     {
       "source": "Naturaltein",
