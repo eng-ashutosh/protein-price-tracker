@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12 01:10 IST",
+  "checked_at": "2026-12-12 23:50 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -99,18 +99,6 @@
     },
     {
       "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
-      "size_g": 500.0,
-      "price_per_100g": 179.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
       "name": "Nakpro Nutrition Platinum Soy Protein Isolate",
       "brand": "Nakpro Nutrition",
       "mrp": 2300,
@@ -166,6 +154,18 @@
       "discount_pct": 6.6,
       "size_g": null,
       "price_per_100g": null,
+      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
+      "brand": "Optimum Nutrition",
+      "mrp": 1079,
+      "price": 1008,
+      "discount_pct": 6.6,
+      "size_g": 155.0,
+      "price_per_100g": 650.32,
       "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
       "in_stock": true
     },
