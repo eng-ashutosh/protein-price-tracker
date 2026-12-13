@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12 23:50 IST",
+  "checked_at": "2026-12-13 23:20 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -627,18 +627,6 @@
     },
     {
       "source": "Wellbeing Nutrition",
-      "name": "Biofermented Yeast Protein Isolate 31g | 500g | Unflavoured (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": 500.0,
-      "price_per_100g": 305.8,
-      "url": "https://wellbeingnutrition.com/products/unflavoured-yeast-protein-powder-500g",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
       "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | Dark Chocolate Hazelnut (Pack of 1)",
       "brand": "Wellbeing Nutrition",
       "mrp": 1799.0,
@@ -695,6 +683,18 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-for-women",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Superfood Plant Protein | British Banoffee Pie (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1799.0,
+      "price": 1529.0,
+      "discount_pct": 15.0,
+      "size_g": null,
+      "price_per_100g": null,
+      "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-in-banoffee-pie",
       "in_stock": true
     },
     {
