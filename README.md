@@ -4,7 +4,7 @@ Daily-updated protein powder prices scraped from Indian D2C brand stores and
 Nutrabay via a [GitHub Actions](.github/workflows/daily-price-check.yml) cron
 job. Data sources and rationale: see [SOURCES.md](SOURCES.md).
 
-**Last checked:** 2026-12-13 23:20 IST
+**Last checked:** 2026-12-15 00:54 IST
 
 Full history: [`data/history.csv`](data/history.csv) &middot; latest snapshot:
 [`data/latest.json`](data/latest.json)
@@ -30,15 +30,15 @@ why Amazon/Flipkart/HealthKart/BigBasket aren't scraped).
 
 | Product | MRP | Price | Discount | ₹/100g (pack) | Stock | Link |
 |---|---:|---:|---:|---:|:---:|---|
-| AS-IT-IS ONE Brown Rice Protein - 27g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (35g) | ₹175 | ₹122 | 30% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-brown-rice-protein-80-designed-as-meal-supplement-lab-tested-unflavoured) |
-| AS-IT-IS ONE Pea Protein Isolate - 29g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (36g sachet) | ₹175 | ₹122 | 30% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-pea-protein-isolate-powder) |
-| AS-IT-IS ONE Soy Protein Isolate - 30g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (35g) | ₹175 | ₹122 | 30% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-buy-soy-protein-isolate-powder-in-india) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Dubai Kunafa) | ₹1,715 | ₹131 | 92% | ₹327.50 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Cafe Mocha) | ₹1,715 | ₹131 | 92% | ₹327.50 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Double Rich chocolate) | ₹1,715 | ₹131 | 92% | ₹327.50 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Irish Chocolate) | ₹1,715 | ₹131 | 92% | ₹327.50 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Kesar Kulfi) | ₹203 | ₹131 | 36% | ₹327.50 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
-| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (42g / Double Rich chocolate) | ₹1,715 | ₹131 | 92% | ₹311.90 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ONE Brown Rice Protein - 27g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (35g) | ₹175 | ₹113 | 35% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-brown-rice-protein-80-designed-as-meal-supplement-lab-tested-unflavoured) |
+| AS-IT-IS ONE Pea Protein Isolate - 29g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (36g sachet) | ₹175 | ₹113 | 35% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-pea-protein-isolate-powder) |
+| AS-IT-IS ONE Soy Protein Isolate - 30g Protein per Serving - Plant Protein - Single-Ingredient, Unflavoured (35g) | ₹175 | ₹113 | 35% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-nutrition-buy-soy-protein-isolate-powder-in-india) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Dubai Kunafa) | ₹1,715 | ₹122 | 93% | ₹305.00 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Cafe Mocha) | ₹1,715 | ₹122 | 93% | ₹305.00 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Double Rich chocolate) | ₹1,715 | ₹122 | 93% | ₹305.00 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Irish Chocolate) | ₹1,715 | ₹122 | 93% | ₹305.00 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (40g / Kesar Kulfi) | ₹203 | ₹122 | 40% | ₹305.00 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
+| AS-IT-IS ATOM NXT Yeast Protein - 31g Protein per Serving - 2.8g Leucine - DigeZyme® Enzymes & 1 Billion CFU Probiotics (42g / Double Rich chocolate) | ₹1,715 | ₹122 | 93% | ₹290.48 | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-nxt-protein) |
 | AS-IT-IS ATOM Beginners Whey Protein - 15g Protein per Serving - With DigeZyme® Enzymes (Choco Hazel Fusion / 37g) | ₹203 | ₹131 | 36% | - | ✅ | [view](https://asitisnutrition.com/products/atom-beginners-whey-protein) |
 | AS-IT-IS ATOM Performance Whey - 25g Protein per Serving - With Safed Musli, Mucuna & DigeZyme® Enzymes (Double Rich Chocolate / 45g) | ₹220 | ₹140 | 36% | - | ✅ | [view](https://asitisnutrition.com/products/as-it-is-atom-performance-whey-1kg-with-safed-musli-for-faster-recovery-highly-bioavailable) |
 | AS-IT-IS ATOM Performance Whey - 25g Protein per Serving - With Safed Musli, Mucuna & DigeZyme® Enzymes (Pista Fusion / 45g) | ₹2,485 | ₹140 | 94% | - | ❌ | [view](https://asitisnutrition.com/products/as-it-is-atom-performance-whey-1kg-with-safed-musli-for-faster-recovery-highly-bioavailable) |
@@ -60,7 +60,7 @@ why Amazon/Flipkart/HealthKart/BigBasket aren't scraped).
 | Daily Fiber + Plant Protein Rich Chocolate Combo | ₹3,715 | ₹2,229 | 40% | - | ✅ | [view](https://in.fastandup.com/products/daily-fiber-plant-protein-rich-chocolate-combo) |
 | Plant Protein Rich Chocolate - 1kg pouch+ Plant Protein Cookies Cream- 1kg Pouch | ₹6,230 | ₹3,426 | 45% | ₹342.65 | ❌ | [view](https://in.fastandup.com/products/plant-protein-rich-chocolate-1kg-pouch-plant-protein-cookies-cream-1kg-pouch) |
 | Fast&Up Whey Essentials - Premium Whey Isolate + Concentrate - Chocolate | ₹5,100 | ₹4,845 | 5% | - | ✅ | [view](https://in.fastandup.com/products/essential-whey-protein-chocolate-25-servings) |
-| Fast&Up Whey Advanced - Isolate + Hydrolyzed Whey - Rich Chocolate | ₹6,300 | ₹5,895 | 6% | - | ✅ | [view](https://in.fastandup.com/products/whey-protein-powder) |
+| Fast&Up Whey Advanced - Isolate + Hydrolyzed Whey - Rich Chocolate | ₹6,300 | ₹5,895 | 6% | - | ❌ | [view](https://in.fastandup.com/products/whey-protein-powder) |
 | Whey Isolate - Rich Chocolate - 30 Servings | ₹7,100 | ₹6,745 | 5% | - | ✅ | [view](https://in.fastandup.com/products/whey-protein-isolate) |
 | Fast&Up Whey Essentials - Premium Whey Isolate + Concentrate - Chocolate | ₹10,200 | ₹9,180 | 10% | - | ✅ | [view](https://in.fastandup.com/products/essential-whey-protein-chocolate-25-servings-pack-of-2) |
 
@@ -131,17 +131,17 @@ why Amazon/Flipkart/HealthKart/BigBasket aren't scraped).
 | Nutrabay Gold Hydrolyzed Pea Protein | ₹99 | ₹69 | 30% | ₹172.50 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
 | Nutrabay Gold Hydrolyzed Pea Protein | ₹69 | ₹69 | 0% | ₹172.50 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
 | Nutrabay Gold Hydrolyzed Pea Protein | ₹99 | ₹99 | 0% | ₹247.50 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
+| Nutrabay Pure Pea Protein Isolate | ₹799 | ₹599 | 25% | ₹119.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768) |
 | TruNativ Plant Based Everyday Protein - Protein You Can Cook With! | ₹699 | ₹599 | 14% | ₹363.03 | ✅ | [view](https://nutrabay.com/product/trunativ-plant-based-everyday-protein-protein-you-can-cook-with/?pId=9485223) |
-| Nutrabay Pure Pea Protein Isolate | ₹799 | ₹649 | 19% | ₹129.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768) |
 | Nutrabay BioAbsorb™ Whey Protein Powder - Clinically Tested 54% Better Protein Absorption - 26g Protein/Scoop - India's 1st Protein with ProDiFi™ for No Bloating - No Added Sugar | ₹859 | ₹699 | 19% | ₹386.19 | ✅ | [view](https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444) |
+| Nutrabay Gold Hydrolyzed Pea Protein | ₹1,099 | ₹799 | 27% | ₹159.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
+| Nutrabay Gold Hydrolyzed Pea Protein | ₹1,099 | ₹799 | 27% | ₹159.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
 | Nutrabay Gold Hydrolyzed Pea Protein | ₹1,099 | ₹899 | 18% | ₹179.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
-| Nutrabay Gold Hydrolyzed Pea Protein | ₹1,099 | ₹899 | 18% | ₹179.80 | ✅ | [view](https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532) |
-| Nakpro Nutrition Platinum Soy Protein Isolate | ₹2,300 | ₹899 | 61% | ₹89.90 | ✅ | [view](https://nutrabay.com/product/nakpro-vegan-soy-protein-isolate-90-raw-pure-natural-vegetarian-plant-protein-supplement-powder/?pId=3990475) |
+| Nakpro Nutrition Soy Protein Isolate | ₹2,300 | ₹899 | 61% | ₹89.90 | ✅ | [view](https://nutrabay.com/product/nakpro-vegan-soy-protein-isolate-90-raw-pure-natural-vegetarian-plant-protein-supplement-powder/?pId=3990475) |
 | OSOAA Pea Protein Hydrolysate – Unflavoured | ₹2,499 | ₹949 | 62% | ₹94.90 | ✅ | [view](https://nutrabay.com/product/osoaa-pea-protein-hydrolysate-unflavoured-29g-protein-531g-bcaa-180g-fiber-per-serve/?pId=8064183) |
 | Nutrabay Pure Pea Protein Isolate | ₹1,349 | ₹999 | 26% | ₹99.90 | ✅ | [view](https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768) |
-| Naturaltein Plant Protein | ₹2,225 | ₹999 | 55% | ₹199.80 | ✅ | [view](https://nutrabay.com/product/naturaltein-vegan-plant-protein/?pId=6742490) |
+| Nutrabay Pure Soy Protein Isolate | ₹1,349 | ₹999 | 26% | ₹99.90 | ✅ | [view](https://nutrabay.com/product/nutrabay-pure-100-soy-protein-isolate/?pId=4186049) |
 | Optimum Nutrition (ON) Gold Standard Whey Protein Powder | ₹1,079 | ₹1,008 | 7% | - | ✅ | [view](https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481) |
-| Optimum Nutrition (ON) Gold Standard Whey Protein Powder | ₹1,079 | ₹1,008 | 7% | ₹650.32 | ✅ | [view](https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481) |
 | Optimum Nutrition (ON) Gold Standard Whey Protein Powder | ₹1,079 | ₹1,008 | 7% | ₹650.32 | ✅ | [view](https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481) |
 
 ## OZiva
