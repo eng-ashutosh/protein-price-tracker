@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21 16:10 IST",
+  "checked_at": "2026-12-22 15:49 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -147,14 +147,14 @@
     },
     {
       "source": "Nutrabay",
-      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
-      "brand": "Optimum Nutrition",
-      "mrp": 1079,
-      "price": 1008,
-      "discount_pct": 6.6,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
+      "name": "Nutrabay Pure Soy Protein Isolate",
+      "brand": "Nutrabay",
+      "mrp": 1349,
+      "price": 999,
+      "discount_pct": 25.9,
+      "size_g": 1000.0,
+      "price_per_100g": 99.9,
+      "url": "https://nutrabay.com/product/nutrabay-pure-100-soy-protein-isolate/?pId=4186049",
       "in_stock": true
     },
     {
@@ -615,6 +615,66 @@
     },
     {
       "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 31g | 500g | Unflavoured (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1799.0,
+      "price": 1230.0,
+      "discount_pct": 31.6,
+      "size_g": 500.0,
+      "price_per_100g": 246.0,
+      "url": "https://wellbeingnutrition.com/products/unflavoured-yeast-protein-powder-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 24g| 500g |2B CFU Probiotics| 3 Digestive Enzymes | French Vanilla (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1899.0,
+      "price": 1299.0,
+      "discount_pct": 31.6,
+      "size_g": 500.0,
+      "price_per_100g": 259.8,
+      "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-french-vanilla-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 24g| 500g |2B CFU Probiotics| 3 Digestive Enzymes |Mixed Berry (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1899.0,
+      "price": 1299.0,
+      "discount_pct": 31.6,
+      "size_g": 500.0,
+      "price_per_100g": 259.8,
+      "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-mixed-berry-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 24g| 500g |2B CFU Probiotics| 3 Digestive Enzymes |Dark Chocolate (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1899.0,
+      "price": 1299.0,
+      "discount_pct": 31.6,
+      "size_g": 500.0,
+      "price_per_100g": 259.8,
+      "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-dark-chocolate-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Biofermented Yeast Protein Isolate 24g| 500g |2B CFU Probiotics| 3 Digestive Enzymes | Cold Coffee (Pack of 1)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1899.0,
+      "price": 1299.0,
+      "discount_pct": 31.6,
+      "size_g": 500.0,
+      "price_per_100g": 259.8,
+      "url": "https://wellbeingnutrition.com/products/yeast-protein-powder-cold-coffee-500g",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
       "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | Italian Cafe Mocha (Pack of 1)",
       "brand": "Wellbeing Nutrition",
       "mrp": 1799.0,
@@ -635,66 +695,6 @@
       "size_g": 500.0,
       "price_per_100g": 305.8,
       "url": "https://wellbeingnutrition.com/products/vegan-protein-dark-chocolate-hazelnut",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | Belgian Dark Chocolate (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": 500.0,
-      "price_per_100g": 305.8,
-      "url": "https://wellbeingnutrition.com/products/vegan-protein-belgian-chocolate",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | French Vanilla Caramel (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": 500.0,
-      "price_per_100g": 305.8,
-      "url": "https://wellbeingnutrition.com/products/vegan-protein-french-vanilla-caramel",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Plant Protein 22g | 500g | 3B CFU Probiotics | Canadian Mixed Berry (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": 500.0,
-      "price_per_100g": 305.8,
-      "url": "https://wellbeingnutrition.com/products/vegan-protein-canadian-mixed-berry",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Her Superfood Plant Protein | Chocolate Peanut Butter (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-for-women",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Superfood Plant Protein | British Banoffee Pie (Pack of 1)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1799.0,
-      "price": 1529.0,
-      "discount_pct": 15.0,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-in-banoffee-pie",
       "in_stock": true
     },
     {
@@ -879,18 +879,6 @@
     },
     {
       "source": "MyFitness",
-      "name": "Pro.Fitness High Protein Chocolate Oats 20g | Dark Chocolate | Healthy Oats With Nuts, Seeds & Added Whey",
-      "brand": "MYFITNESS",
-      "mrp": 39.0,
-      "price": 2.0,
-      "discount_pct": 94.9,
-      "size_g": 20,
-      "price_per_100g": null,
-      "url": "https://myfitness.co.in/products/pro-fitness-high-protein-chocolate-oats-dark-chocolate-healthy-oats-with-nuts-seeds-added-whey",
-      "in_stock": true
-    },
-    {
-      "source": "MyFitness",
       "name": "Pro.Fitness High Protein Chocolate Oats | Dark Chocolate | Healthy Oats With Nuts, Seeds & Added Whey (375g)",
       "brand": "MYFITNESS",
       "mrp": 339.0,
@@ -1055,6 +1043,18 @@
       "size_g": 510,
       "price_per_100g": 58.63,
       "url": "https://myfitness.co.in/products/myfitness-zero-chocolate-peanut-butter-crunchy-zero-sugar-extra-crunch-510g-27g-protein-10g-fiber-tasty-healthy-nut-butter-spread-cholesterol-free-zero-trans-fat-crunchy-peanut-butter",
+      "in_stock": true
+    },
+    {
+      "source": "MyFitness",
+      "name": "MyFitness Peanut Butter - Dark Chocolate | 30% Protein | Smooth | Rich Chocolate Peanut Butter Spread (510 g)",
+      "brand": "MYFITNESS",
+      "mrp": 399.0,
+      "price": 299.0,
+      "discount_pct": 25.1,
+      "size_g": 610,
+      "price_per_100g": 49.02,
+      "url": "https://myfitness.co.in/products/myfitness-olympia-edition-dark-chocolate-peanut-butter-with-added-whey-smooth",
       "in_stock": true
     },
     {
