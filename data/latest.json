@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 15:49 IST",
+  "checked_at": "2026-12-23 15:40 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -27,6 +27,30 @@
     },
     {
       "source": "Nutrabay",
+      "name": "Nutrabay Pure Pea Protein Isolate",
+      "brand": "Nutrabay",
+      "mrp": 799,
+      "price": 549,
+      "discount_pct": 31.3,
+      "size_g": 500.0,
+      "price_per_100g": 109.8,
+      "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay BioAbsorb™ Whey Protein Powder | Clinically Tested 54% Better Protein Absorption | 26g Protein/Scoop | India's 1st Protein with ProDiFi™ for No Bloating | No Added Sugar",
+      "brand": "Nutrabay",
+      "mrp": 859,
+      "price": 599,
+      "discount_pct": 30.3,
+      "size_g": 181.0,
+      "price_per_100g": 330.94,
+      "url": "https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
       "name": "TruNativ Plant Based Everyday Protein - Protein You Can Cook With!",
       "brand": "TruNativ",
       "mrp": 699,
@@ -39,74 +63,62 @@
     },
     {
       "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 1099,
+      "price": 699,
+      "discount_pct": 36.4,
+      "size_g": 500.0,
+      "price_per_100g": 139.8,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 1099,
+      "price": 699,
+      "discount_pct": 36.4,
+      "size_g": 500.0,
+      "price_per_100g": 139.8,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 1099,
+      "price": 699,
+      "discount_pct": 36.4,
+      "size_g": 500.0,
+      "price_per_100g": 139.8,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 1099,
+      "price": 799,
+      "discount_pct": 27.3,
+      "size_g": 500.0,
+      "price_per_100g": 159.8,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
       "name": "Nutrabay Pure Pea Protein Isolate",
       "brand": "Nutrabay",
-      "mrp": 799,
-      "price": 649,
-      "discount_pct": 18.8,
-      "size_g": 500.0,
-      "price_per_100g": 129.8,
+      "mrp": 1349,
+      "price": 849,
+      "discount_pct": 37.1,
+      "size_g": 1000.0,
+      "price_per_100g": 84.9,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay BioAbsorb™ Whey Protein Powder | Clinically Tested 54% Better Protein Absorption | 26g Protein/Scoop | India's 1st Protein with ProDiFi™ for No Bloating | No Added Sugar",
-      "brand": "Nutrabay",
-      "mrp": 859,
-      "price": 699,
-      "discount_pct": 18.6,
-      "size_g": 181.0,
-      "price_per_100g": 386.19,
-      "url": "https://nutrabay.com/product/nutrabay-bioabsorb-whey-protein/?pId=8042444",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
-      "size_g": 500.0,
-      "price_per_100g": 179.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
-      "size_g": 500.0,
-      "price_per_100g": 179.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
-      "size_g": 500.0,
-      "price_per_100g": 179.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
-      "brand": "Nutrabay",
-      "mrp": 1099,
-      "price": 899,
-      "discount_pct": 18.2,
-      "size_g": 500.0,
-      "price_per_100g": 179.8,
-      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
       "in_stock": true
     },
     {
@@ -123,6 +135,18 @@
     },
     {
       "source": "Nutrabay",
+      "name": "Naturaltein Plant Protein",
+      "brand": "Naturaltein",
+      "mrp": 2225,
+      "price": 949,
+      "discount_pct": 57.3,
+      "size_g": 500.0,
+      "price_per_100g": 189.8,
+      "url": "https://nutrabay.com/product/naturaltein-vegan-plant-protein/?pId=6742490",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
       "name": "OSOAA Pea Protein Hydrolysate – Unflavoured",
       "brand": "OSOAA",
       "mrp": 2499,
@@ -131,18 +155,6 @@
       "size_g": 1000.0,
       "price_per_100g": 94.9,
       "url": "https://nutrabay.com/product/osoaa-pea-protein-hydrolysate-unflavoured-29g-protein-531g-bcaa-180g-fiber-per-serve/?pId=8064183",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Nutrabay Pure Pea Protein Isolate",
-      "brand": "Nutrabay",
-      "mrp": 1349,
-      "price": 999,
-      "discount_pct": 25.9,
-      "size_g": 1000.0,
-      "price_per_100g": 99.9,
-      "url": "https://nutrabay.com/product/nutrabay-pure-100-pea-protein-isolate/?pId=4537768",
       "in_stock": true
     },
     {
@@ -167,18 +179,6 @@
       "size_g": 155.0,
       "price_per_100g": 650.32,
       "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "OSOAA Pea Protein Hydrolysate",
-      "brand": "OSOAA",
-      "mrp": 2499,
-      "price": 1039,
-      "discount_pct": 58.4,
-      "size_g": 1000.0,
-      "price_per_100g": 103.9,
-      "url": "https://nutrabay.com/product/osoaa-pea-protein-hydrolysate-26g-protein-478g-bcaa-486g-fiber-per-serve/?pId=7613837",
       "in_stock": true
     },
     {
@@ -435,18 +435,6 @@
     },
     {
       "source": "OZiva",
-      "name": "Plant Protein + Pro-Digest Assorted flavour | Sachets of 5",
-      "brand": "OZiva",
-      "mrp": 699.0,
-      "price": 433.0,
-      "discount_pct": 38.1,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://oziva.in/products/plant-protein-pro-digest-copy-1",
-      "in_stock": true
-    },
-    {
-      "source": "OZiva",
       "name": "Vegan Collagen, Clinically Proven (Watermelon / Starter Pack-125g)",
       "brand": "OZiva",
       "mrp": 499.0,
@@ -491,6 +479,18 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://oziva.in/products/plant-protein-pro-digest-assorted-flavour-sachets-of-5-copy",
+      "in_stock": true
+    },
+    {
+      "source": "OZiva",
+      "name": "Plant Protein + Pro-Digest Assorted flavour | Sachets of 5",
+      "brand": "OZiva",
+      "mrp": 699.0,
+      "price": 699.0,
+      "discount_pct": 0.0,
+      "size_g": null,
+      "price_per_100g": null,
+      "url": "https://oziva.in/products/plant-protein-pro-digest-copy-1",
       "in_stock": true
     },
     {
@@ -879,6 +879,18 @@
     },
     {
       "source": "MyFitness",
+      "name": "Pro.Fitness High Protein Chocolate Oats 20g | Dark Chocolate | Healthy Oats With Nuts, Seeds & Added Whey",
+      "brand": "MYFITNESS",
+      "mrp": 39.0,
+      "price": 2.0,
+      "discount_pct": 94.9,
+      "size_g": 20,
+      "price_per_100g": null,
+      "url": "https://myfitness.co.in/products/pro-fitness-high-protein-chocolate-oats-dark-chocolate-healthy-oats-with-nuts-seeds-added-whey",
+      "in_stock": true
+    },
+    {
+      "source": "MyFitness",
       "name": "Pro.Fitness High Protein Chocolate Oats | Dark Chocolate | Healthy Oats With Nuts, Seeds & Added Whey (375g)",
       "brand": "MYFITNESS",
       "mrp": 339.0,
@@ -1043,18 +1055,6 @@
       "size_g": 510,
       "price_per_100g": 58.63,
       "url": "https://myfitness.co.in/products/myfitness-zero-chocolate-peanut-butter-crunchy-zero-sugar-extra-crunch-510g-27g-protein-10g-fiber-tasty-healthy-nut-butter-spread-cholesterol-free-zero-trans-fat-crunchy-peanut-butter",
-      "in_stock": true
-    },
-    {
-      "source": "MyFitness",
-      "name": "MyFitness Peanut Butter - Dark Chocolate | 30% Protein | Smooth | Rich Chocolate Peanut Butter Spread (510 g)",
-      "brand": "MYFITNESS",
-      "mrp": 399.0,
-      "price": 299.0,
-      "discount_pct": 25.1,
-      "size_g": 610,
-      "price_per_100g": 49.02,
-      "url": "https://myfitness.co.in/products/myfitness-olympia-edition-dark-chocolate-peanut-butter-with-added-whey-smooth",
       "in_stock": true
     },
     {
