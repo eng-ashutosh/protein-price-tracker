@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 15:57 IST",
+  "checked_at": "2026-12-25 16:09 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -10,6 +10,30 @@
       "discount_pct": 0.0,
       "size_g": 40.0,
       "price_per_100g": 172.5,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 99,
+      "price": 69,
+      "discount_pct": 30.3,
+      "size_g": 40.0,
+      "price_per_100g": 172.5,
+      "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "Nutrabay Gold Hydrolyzed Pea Protein",
+      "brand": "Nutrabay",
+      "mrp": 99,
+      "price": 99,
+      "discount_pct": 0.0,
+      "size_g": 40.0,
+      "price_per_100g": 247.5,
       "url": "https://nutrabay.com/product/nutrabay-gold-hydrolyzed-pea-protein/?pId=3302532",
       "in_stock": true
     },
@@ -155,30 +179,6 @@
       "size_g": 1000.0,
       "price_per_100g": 99.9,
       "url": "https://nutrabay.com/product/nutrabay-pure-100-soy-protein-isolate/?pId=4186049",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "OSOAA Pea Protein Hydrolysate",
-      "brand": "OSOAA",
-      "mrp": 2499,
-      "price": 1039,
-      "discount_pct": 58.4,
-      "size_g": 1000.0,
-      "price_per_100g": 103.9,
-      "url": "https://nutrabay.com/product/osoaa-pea-protein-hydrolysate-26g-protein-478g-bcaa-486g-fiber-per-serve/?pId=7613837",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
-      "name": "Optimum Nutrition (ON) Gold Standard Whey Protein Powder",
-      "brand": "Optimum Nutrition",
-      "mrp": 1349,
-      "price": 1079,
-      "discount_pct": 20.0,
-      "size_g": null,
-      "price_per_100g": null,
-      "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
       "in_stock": true
     },
     {
