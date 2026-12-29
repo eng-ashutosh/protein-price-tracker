@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 17:08 IST",
+  "checked_at": "2026-12-29 16:35 IST",
   "items": [
     {
       "source": "Nutrabay",
@@ -147,18 +147,6 @@
     },
     {
       "source": "Nutrabay",
-      "name": "Nakpro Nutrition Soy Protein Isolate",
-      "brand": "Nakpro Nutrition",
-      "mrp": 2300,
-      "price": 899,
-      "discount_pct": 60.9,
-      "size_g": 1000.0,
-      "price_per_100g": 89.9,
-      "url": "https://nutrabay.com/product/nakpro-vegan-soy-protein-isolate-90-raw-pure-natural-vegetarian-plant-protein-supplement-powder/?pId=3990475",
-      "in_stock": true
-    },
-    {
-      "source": "Nutrabay",
       "name": "OSOAA Pea Protein Hydrolysate – Unflavoured",
       "brand": "OSOAA",
       "mrp": 2499,
@@ -179,6 +167,18 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://nutrabay.com/product/optimum-nutrition-on-100-whey-gold-standard-2/?pId=4471481",
+      "in_stock": true
+    },
+    {
+      "source": "Nutrabay",
+      "name": "OSOAA Pea Protein Hydrolysate",
+      "brand": "OSOAA",
+      "mrp": 2499,
+      "price": 1039,
+      "discount_pct": 58.4,
+      "size_g": 1000.0,
+      "price_per_100g": 103.9,
+      "url": "https://nutrabay.com/product/osoaa-pea-protein-hydrolysate-26g-protein-478g-bcaa-486g-fiber-per-serve/?pId=7613837",
       "in_stock": true
     },
     {
@@ -570,10 +570,10 @@
       "name": "Creatine Monohydrate | 100g | 300mg Taurine | Unflavoured (Pack of 1)",
       "brand": "Wellbeing Nutrition",
       "mrp": 549.0,
-      "price": 494.0,
-      "discount_pct": 10.0,
+      "price": 439.0,
+      "discount_pct": 20.0,
       "size_g": 100.0,
-      "price_per_100g": 494.0,
+      "price_per_100g": 439.0,
       "url": "https://wellbeingnutrition.com/products/creatine-monohydrate-unflavored",
       "in_stock": true
     },
@@ -582,10 +582,10 @@
       "name": "Creatine Monohydrate + HCL | 100g | 300mg Taurine | Unflavoured (Pack of 1)",
       "brand": "Wellbeing Nutrition",
       "mrp": 649.0,
-      "price": 584.0,
-      "discount_pct": 10.0,
+      "price": 519.0,
+      "discount_pct": 20.0,
       "size_g": 100.0,
-      "price_per_100g": 584.0,
+      "price_per_100g": 519.0,
       "url": "https://wellbeingnutrition.com/products/creatine-monohydrate-hcl-100g-unflavored",
       "in_stock": true
     },
@@ -594,11 +594,23 @@
       "name": "Creatine Monohydrate | 100g | 300mg Taurine | Unflavoured (Pack of 2)",
       "brand": "Wellbeing Nutrition",
       "mrp": 1098.0,
-      "price": 988.0,
-      "discount_pct": 10.0,
+      "price": 878.0,
+      "discount_pct": 20.0,
       "size_g": 100.0,
-      "price_per_100g": 988.0,
+      "price_per_100g": 878.0,
       "url": "https://wellbeingnutrition.com/products/creatine-monohydrate-unflavored",
+      "in_stock": true
+    },
+    {
+      "source": "Wellbeing Nutrition",
+      "name": "Creatine Monohydrate + HCL | 100g | 300mg Taurine | Unflavoured (Pack of 2)",
+      "brand": "Wellbeing Nutrition",
+      "mrp": 1298.0,
+      "price": 1038.0,
+      "discount_pct": 20.0,
+      "size_g": 100.0,
+      "price_per_100g": 1038.0,
+      "url": "https://wellbeingnutrition.com/products/creatine-monohydrate-hcl-100g-unflavored",
       "in_stock": true
     },
     {
@@ -623,18 +635,6 @@
       "size_g": null,
       "price_per_100g": null,
       "url": "https://wellbeingnutrition.com/products/superfood-plant-protein-powder-in-banoffee-pie",
-      "in_stock": true
-    },
-    {
-      "source": "Wellbeing Nutrition",
-      "name": "Creatine Monohydrate + HCL | 100g | 300mg Taurine | Unflavoured (Pack of 2)",
-      "brand": "Wellbeing Nutrition",
-      "mrp": 1298.0,
-      "price": 1168.0,
-      "discount_pct": 10.0,
-      "size_g": 100.0,
-      "price_per_100g": 1168.0,
-      "url": "https://wellbeingnutrition.com/products/creatine-monohydrate-hcl-100g-unflavored",
       "in_stock": true
     },
     {
